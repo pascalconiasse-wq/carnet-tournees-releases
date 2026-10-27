@@ -1,0 +1,6 @@
+{
+  "versionCode": 18,
+  "versionName": "18",
+  "apk": "https://raw.githubusercontent.com/pascalconiasse-wq/carnet-tournees-releases/main/CarnetTournees-18.apk",
+  "notes": "Fichiers enregistrés et envoyés nommés par semaine et tournée (ex. S45_T8.xlsx). Nouvelle rubrique « Notices techniques » dans Infos et réglages, avec la notice de réglage des stations des barrages de Lapalisse et du Gage (dont le retrait de 20 m pour Lapalisse)."
+}
